@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+//Mostrar un arreglo:
 void mostrar(int arr[], int n) {
   cout << "Arreglo Original: " <<endl;
   for (int i = 0; i < n; i++) {
@@ -27,7 +28,6 @@ int main() {
 
   insert(arr,n,posicion,valor);
   mostrar(arr,n);
-
   
   return 0;
   
